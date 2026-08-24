@@ -2,13 +2,6 @@
 
 Creates danish `.m4b` audiobooks from an EPUB file or a directory of EPUBs.
 
-Run:
-
-```bash
-cd /home/mqsh/Projects/epub-to-audiobook
-python3 epub-to-audiobook.py "/home/mqsh/Documents/Books/Simone de Beauvoir - Det Andet Køn"
-```
-
 To convert another EPUB or a directory of EPUBs:
 
 ```bash
